@@ -1,0 +1,14 @@
+version,block,cases,pass_rate,balanced_acc,note
+Baseline: colour histogram + LogReg,1 Classical ML,200,0.53,0.53,C=10
+ResNet-18 features + LogReg,1 Classical ML + 3 CNN,200,0.88,0.8800000000000001,C=0.01
+ResNet-18 features + MLP (PyTorch),2 MLP + 3 CNN,200,0.91,0.9099999999999999,
+CLIP embeddings + LogReg,1 Classical ML + 7 Embedding,200,0.94,0.9400000000000001,C=0.1
+CLIP zero-shot (no training tiles),7 Embedding,200,0.41,0.41,
+Fine-tuned ResNet-18,3 CNN + A Transfer learning,200,0.935,0.9349999999999999,"8 epochs, 27s"
+"Gemini (gemini-3.5-flash-lite), plain prompt",8 LLM,50,0.66,0.6599999999999999,
+"Gemini (gemini-3.5-flash-lite), designed prompt",8 LLM + C Prompt design,50,0.66,0.66,
+"Qwen2.5-VL-3B-Instruct, plain prompt",8 LLM,50,0.26,0.26,
+"Qwen2.5-VL-3B-Instruct, designed prompt",8 LLM + C Prompt design,50,0.12,0.12,
+Fine-tuned ResNet-18 on the same LLM cases,3 CNN (reference),50,0.96,0.96,
+CLIP semantic search,7 Embedding + B Semantic search,10,0.6,,pass = at least 3 of top-5 correct
+keyword lookup,3 CNN (labels only),10,0.3,,pass = at least 3 of top-5 correct

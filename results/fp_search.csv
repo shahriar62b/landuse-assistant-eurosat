@@ -1,0 +1,21 @@
+query,intended,method,hits_top5,pass
+ploughed farmland with crop strips,AnnualCrop,keyword lookup,5,True
+ploughed farmland with crop strips,AnnualCrop,CLIP semantic search,3,True
+dense woodland seen from above,Forest,keyword lookup,0,False
+dense woodland seen from above,Forest,CLIP semantic search,3,True
+wild shrubs and natural grassy vegetation,HerbaceousVegetation,keyword lookup,5,True
+wild shrubs and natural grassy vegetation,HerbaceousVegetation,CLIP semantic search,3,True
+a motorway with an interchange,Highway,keyword lookup,0,False
+a motorway with an interchange,Highway,CLIP semantic search,5,True
+big warehouses and factory roofs,Industrial,keyword lookup,0,False
+big warehouses and factory roofs,Industrial,CLIP semantic search,4,True
+green meadow for grazing cattle,Pasture,keyword lookup,0,False
+green meadow for grazing cattle,Pasture,CLIP semantic search,2,False
+orchard or vineyard rows,PermanentCrop,keyword lookup,0,False
+orchard or vineyard rows,PermanentCrop,CLIP semantic search,2,False
+a neighbourhood of small houses and streets,Residential,keyword lookup,0,False
+a neighbourhood of small houses and streets,Residential,CLIP semantic search,5,True
+water winding between fields,River,keyword lookup,0,False
+water winding between fields,River,CLIP semantic search,1,False
+open water of a lake or the sea,SeaLake,keyword lookup,5,True
+open water of a lake or the sea,SeaLake,CLIP semantic search,0,False
