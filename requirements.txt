@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers>=4.56
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+pillow
+google-genai
+huggingface_hub
+safetensors
+accelerate

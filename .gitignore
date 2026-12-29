@@ -1,0 +1,11 @@
+.env
+*.env
+secrets*
+kaggle.json
+*.pt
+*.pth
+*.safetensors
+data/
+DualCore_FP/
+__pycache__/
+.ipynb_checkpoints/
