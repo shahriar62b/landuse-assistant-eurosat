@@ -21,7 +21,7 @@ python examples/predict_tile.py path/to/tile.jpg --repo 5AK13/resnet18-eurosat-l
 ```
 Tested on: Windows 10, Python 3.11.9; AnnualCrop_536.jpg -> `{'land_use': 'AnnualCrop', 'confidence': 0.992, 'needs_review': False, 'runner_up': 'Highway'}`
 
-Any EuroSAT RGB tile works, e.g. `AnnualCrop_536.jpg` from https://github.com/phelber/EuroSAT.
+Any EuroSAT RGB tile works, e.g. `AnnualCrop_536.jpg` from https://github.com/phelber/EuroSAT. Download EuroSAT_RGB.zip using the link on that page and unzip it to get the tiles.
 
 **Full pipeline (GPU, 30–45 min):** open the notebook with the Colab badge above (or import it into Kaggle).
 1. Choose a T4 GPU runtime.
