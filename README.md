@@ -19,6 +19,8 @@
 pip install torch torchvision huggingface_hub safetensors pillow
 python examples/predict_tile.py path/to/tile.jpg --repo 5AK13/resnet18-eurosat-landuse
 ```
+Tested on: Windows 10, Python 3.11.9; AnnualCrop_536.jpg -> `{'land_use': 'AnnualCrop', 'confidence': 0.992, 'needs_review': False, 'runner_up': 'Highway'}`
+
 Any EuroSAT RGB tile works, e.g. `AnnualCrop_536.jpg` from https://github.com/phelber/EuroSAT.
 
 **Full pipeline (GPU, 30–45 min):** open the notebook with the Colab badge above (or import it into Kaggle).
